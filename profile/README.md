@@ -1,11 +1,21 @@
 # AgriGym
 
-How would you test two grippers on the same fruit, or two irrigation schedules in the same growing season? We’re building AgriGym so researchers can repeat those experiments in simulation.
+Simulation for agricultural robotics and crop management.
 
-**[AgriGym Robotics](https://agrigym.ai/robotics)**  
-Our MuJoCo prototype lets researchers reset a strawberry plant between attempts and test whether a robot can pick ripe fruit without disturbing nearby berries.
+Test a harvesting robot in a greenhouse, navigate a rover through a cornfield, or manage an entire growing season.
 
-**[AgriGym Crop Care](https://agrigym.ai/crop-care)**  
-We’re developing a simulator that uses crop physiology and greenhouse data to compare how irrigation, climate control, and pest management affect yield.
+### [Greenhouse Robots](https://agrigym.ai/robotics)
 
-[**Visit agrigym.ai**](https://agrigym.ai/) · The simulator and wiki are private during development.
+Watch Zordibot harvest strawberries and compare two ways to pick a ripe berry. Our MuJoCo prototype lets researchers repeat a pick and measure how the surrounding plant responds.
+
+### [Field Robots](https://agrigym.ai/AgriGym-OpenField)
+
+Drive a rover through corn, cotton or lavender in your browser. Compare your route with a vision controller and see what happens when the rows disappear.
+
+### [Crop Care](https://agrigym.ai/crop-care)
+
+Manage tomatoes, cucumbers, lettuce or strawberries one day at a time. Keep the weather fixed and compare how irrigation, climate control and pest management affect the harvest.
+
+[How It Works](https://agrigym.ai/how-it-works) · [About](https://agrigym.ai/about) · [Contribute](https://agrigym.ai/about#contribute)
+
+The simulator repositories and developer wiki are private during development.
